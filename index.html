@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -35,7 +35,7 @@
 
 <!-- HERO -->
 <section class="hero">
-  <canvas id="map" aria-hidden="true"></canvas>
+  <div class="map-wrap" id="mapWrap" aria-hidden="true"><canvas class="map-base"></canvas><canvas class="map-top"></canvas></div>
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-inner wrap">
     <h1 class="hero-title">An AI data center powered by the cheapest energy at the gateway to Europe&nbsp;and&nbsp;Africa</h1>
@@ -291,7 +291,7 @@
 
 <!-- CONTACT + FOOTER -->
 <footer class="foot" id="contact">
-  <canvas id="footMap" aria-hidden="true"></canvas>
+  <div class="map-wrap foot-map" id="footWrap" aria-hidden="true"><canvas class="map-base"></canvas><canvas class="map-top"></canvas></div>
   <div class="wrap foot-inner">
     <h2 class="foot-title reveal">Full materials are shared under&nbsp;NDA.</h2>
     <p class="foot-sub reveal">Financial model, site and grid documentation, and the fund structure — for a limited number of potential investors and operators.</p>
@@ -318,6 +318,6 @@
 </footer>
 </main>
 
-<script src="app.js?v=3" defer></script>
+<script src="app.js?v=4" defer></script>
 </body>
 </html>
