@@ -34,7 +34,8 @@ b{font-weight:inherit}
   background:rgba(20,20,18,.55);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
   border:1px solid rgba(255,255,255,.08);transition:background .4s var(--ease),border-color .4s,color .4s}
 .nav.on-light{background:rgba(255,255,255,.78);border-color:rgba(0,0,0,.06);color:var(--text-l)}
-.brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:18px;letter-spacing:-.02em}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:19px;letter-spacing:-.035em}
+.brand-mark{height:19px;width:auto;flex:none}
 .brand-dot{width:10px;height:10px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(255,138,61,.18),0 0 18px rgba(255,138,61,.7)}
 .nav-links{display:flex;gap:4px;margin-left:auto}
 .nav-links a{padding:9px 14px;border-radius:999px;font-size:15px;opacity:.78;transition:opacity .2s,background .2s}
